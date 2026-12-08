@@ -52,8 +52,7 @@ BankingManagementSystem/
                 ├── Bank.java
                 ├── Customers.java
                 ├── PasswordUtil.java
-                ├── PWD.java
-                └── TestBank.java
+                └── Main.java
 ```
 
 ## ⚙️ How to Run the Project
@@ -61,7 +60,7 @@ BankingManagementSystem/
 **Step 1: Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/dharmendraa17/Banking-System
 ```
 
 **Step 2: Open the project**
@@ -84,7 +83,7 @@ If you are using Maven, add this dependency to your `pom.xml`:
 
 **Step 4: Run the application**
 
-Open `TestBank.java` and run its `main()` method.
+Open `Main.java` and run its `main()` method.
 
 ## 📚 Concepts Practiced
 
@@ -118,9 +117,9 @@ Open `TestBank.java` and run its `main()` method.
 
 Java Developer | MCA Student | Aspiring Software Developer
 
-GitHub: [Your GitHub Profile](https://github.com/)
+GitHub: https://github.com/dharmendraa17/
 
-LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/dharmendrasahu17/)
+LinkedIn: https://linkedin.com/in/dharmendrasahu17/
 
 ---
 
