@@ -41,7 +41,6 @@ The Bank Management System is a Java-based application designed to perform basic
 - BCrypt Password Hashing
 
 ## 📂 Project Structure
-
 ```text
 BankingManagementSystem/
 │
@@ -49,6 +48,7 @@ BankingManagementSystem/
     └── com/
         └── in/
             └── BankingSystem/
+                ├── AccountType.java
                 ├── Bank.java
                 ├── Customers.java
                 ├── PasswordUtil.java
